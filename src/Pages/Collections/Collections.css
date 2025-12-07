@@ -1,0 +1,168 @@
+
+.all-new{
+    display: flex;
+    /* gap: 60px; */
+    justify-content: space-around;
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.all{
+    display: flex   ;
+    gap: 30px;
+    margin-bottom: 10px;
+    margin-left: 20px;
+    margin-top: 30px;
+}
+.all1{
+font-family: Beatrice Headline Trial;
+font-weight: 700;
+font-style: Medium;
+font-size: 16px;
+text-transform: uppercase;
+color:#8A8A8A ;
+cursor: pointer;
+border: none;
+background-color: transparent;
+}
+.all1:hover{
+    color: #000000;
+}
+.all2{
+font-family: Beatrice Trial;
+font-weight: 700;
+font-style: Regular;
+font-size: 16px;
+color: #8A8A8A;
+border: none;
+cursor: pointer;
+background-color: transparent;
+}
+.all2:hover{
+    color: #000000;
+}
+
+.new{
+    font-family: Beatrice Deck Trial;
+    font-weight: 800;
+    font-style: Extrabold;
+    font-size: 48px;
+    text-transform: uppercase;
+    width: 300px;
+    margin-left: 20px;
+}
+
+.body1 {
+    position: relative; 
+}
+
+.product img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.add{
+    position: absolute;
+    bottom: 2px;
+    right: 120px;
+    padding: 10px;
+    background-color: #cacaca70;
+    width: 38px;
+    height: 38px;
+    border: none;
+    border-radius: 6px;
+}
+
+.add:hover{
+    background-color: #cacaca;
+    cursor: pointer;
+}
+
+.neck{
+    font-family: Beatrice Deck Trial;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 16px;
+    margin-top:10px;
+}
+
+.neck2{
+    font-family: Beatrice Deck Trial;
+    font-weight: 800;
+    font-style: Medium;
+    font-size: 18px;
+    margin-top:10px;
+}
+
+.allprice{
+    display:flex;
+    justify-content: space-between;
+    gap: 35px;
+}
+
+.price{
+    font-family: Beatrice Deck Trial;
+    font-weight: 800;
+    font-style: Medium;
+    font-size: 18px;
+    margin-top: 8px;
+}
+.second1{
+width: 40px;
+height: 40px;
+background-color: #d3caca;
+border: 2px solid #858080;
+
+}
+.second2{
+width: 40px;
+height: 40px;
+background-color: #d3caca;
+border: 2px solid #858080;
+
+}
+.second1:hover{
+    cursor: pointer;
+    background-color: #858080;
+}
+.second2:hover{
+    cursor: pointer;
+    background-color: #858080;
+}
+.second-button{
+    display:flex;
+    gap:10px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.our{
+    font-family: Beatrice Deck Trial;
+font-weight: 600;
+font-style: Regular;
+font-size: 48px;
+text-align: center;
+text-transform: uppercase;
+color: #000000;
+}
+.elegant{
+    font-family: Beatrice Trial;
+font-weight: 400;
+font-style: Light;
+font-size: 16px;
+text-align: center;
+width: 460px;
+margin-left: 400px;
+margin-top: 10px;
+}
+.third-body{
+    margin-top: 40px;
+}
+.all-third{
+    display: flex;
+    gap: 68px;
+    margin: 30px 0px 0px 20px;
+}
+.third2{
+    margin-top: 60px;
+}

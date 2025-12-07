@@ -1,0 +1,102 @@
+
+.all-new{
+    display: flex;
+    gap: 60px;
+    margin-left: 20px;
+    margin-top: 20px;
+}
+
+.new{
+    font-family: Beatrice Deck Trial;
+    font-weight: 800;
+    font-style: Extrabold;
+    font-size: 48px;
+    text-transform: uppercase;
+    width: 300px;
+    margin-left: 20px;
+}
+
+.body1 {
+    position: relative; 
+}
+
+.product img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.add{
+    position: absolute;
+    bottom: 2px;
+    right: 120px;
+    padding: 10px;
+    background-color: #cacaca70;
+    width: 38px;
+    height: 38px;
+    border: none;
+    border-radius: 6px;
+}
+
+.add:hover{
+    background-color: #cacaca;
+    cursor: pointer;
+}
+
+.neck{
+    font-family: Beatrice Deck Trial;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 16px;
+    margin-top:10px;
+}
+
+.neck2{
+    font-family: Beatrice Deck Trial;
+    font-weight: 800;
+    font-style: Medium;
+    font-size: 18px;
+    margin-top:10px;
+}
+
+.allprice{
+    display:flex;
+    justify-content: space-between;
+    gap: 35px;
+}
+
+.price{
+    font-family: Beatrice Deck Trial;
+    font-weight: 800;
+    font-style: Medium;
+    font-size: 18px;
+    margin-top: 8px;
+}
+.second1{
+width: 40px;
+height: 40px;
+background-color: #d3caca;
+border: 2px solid #858080;
+
+}
+.second2{
+width: 40px;
+height: 40px;
+background-color: #d3caca;
+border: 2px solid #858080;
+
+}
+.second1:hover{
+    cursor: pointer;
+    background-color: #858080;
+}
+.second2:hover{
+    cursor: pointer;
+    background-color: #858080;
+}
+.second-button{
+    display:flex;
+    gap:10px;
+    justify-content: center;
+    margin-top: 20px;
+}
